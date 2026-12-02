@@ -1,0 +1,25 @@
+{
+  "generated": "2026-12-02 10:09:57 UTC+8",
+  "sources": [
+    {
+      "name": "HaGeZi Multi LIGHT",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt"
+    },
+    {
+      "name": "anti-AD",
+      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt"
+    },
+    {
+      "name": "AWAvenue Ads Rule",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+    }
+  ],
+  "input_rules": 161315,
+  "duplicate_across_lists": 20598,
+  "covered_by_parent_domain": 12791,
+  "dead_under_exception": 4,
+  "wildcard_dropped": 2,
+  "output_rules": 148518,
+  "final_domains": 148409,
+  "output_file": "adblock-merged.txt"
+}
