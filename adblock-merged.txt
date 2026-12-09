@@ -2,13 +2,13 @@
 ! Title: Merged Lite · HaGeZi Light + anti-AD + AWAvenue
 ! Description: 三源合并精简版：HaGeZi Multi LIGHT + anti-AD + AWAvenue Ads Rule。已去除重复、被父域覆盖的子域规则与例外下的死规则，过滤效果与三源叠加一致。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-09 01:57:16 UTC+8
-! Rules: 156241
+! Generated: 2026-12-09 11:35:21 UTC+8
+! Rules: 156243
 ! Sources:
 !   - HaGeZi Multi LIGHT: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 28518 条 · 父域覆盖 6585 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 28499 条 · 父域覆盖 6585 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0--d.com^
 ||0-02.net^
@@ -687,7 +687,6 @@
 ||123counters.com^
 ||123date.me^
 ||123easyfix.com^
-||123face.net^
 ||123found.com^
 ||123fvd.com^
 ||123greetin.com^
@@ -1135,6 +1134,7 @@
 ||15minadlt.hit.gemius.pl^
 ||15minutecorporatewarrior.com^
 ||15mxfnk6sw.com^
+||15to25.com^
 ||16134024.artcollection.io^
 ||161779.publy.co^
 ||1624larkin.com^
@@ -14769,7 +14769,6 @@
 ||analytic.denwidgets.com^
 ||analytic.detik.com^
 ||analytic.divee.ai^
-||analytic.dkkp.com^
 ||analytic.doogiestays.com^
 ||analytic.edgewoodacademy.com^
 ||analytic.escort24.be^
@@ -20422,6 +20421,7 @@
 ||analytics.wizebot.tv^
 ||analytics.wllv.de^
 ||analytics.wmt.digital^
+||analytics.wogi.biz^
 ||analytics.wohnnet.at^
 ||analytics.wohntrends-shop.com^
 ||analytics.wojas.pl^
@@ -21662,6 +21662,7 @@
 ||api.tongji.today^
 ||api.toppal.tech^
 ||api.totalav.com^
+||api.trackship.shipengine.com^
 ||api.trueaudience.io^
 ||api.ts.feedback.qy.net^
 ||api.tv.sohu.com^
@@ -22338,7 +22339,6 @@
 ||app.lark.com^
 ||app.latrobehealth.com.au^
 ||app.lawnlove.com^
-||app.lbeato.store^
 ||app.leadership.kenblanchard.com^
 ||app.leadspin.dk^
 ||app.learn.datafoundry.com^
@@ -24766,7 +24766,6 @@
 ||awbkht.verktygsproffsen.se^
 ||awbpgqgzfehcmf.com^
 ||awbqcllwwggff.online^
-||awcarsofj.in^
 ||awcrpu.com^
 ||awdddntkckatv.online^
 ||awdeliverynet.com^
@@ -24916,6 +24915,7 @@
 ||axiomaticanger.com^
 ||axisbuild.com^
 ||axiscoreglobal.com^
+||axisdoctrine.com^
 ||axisgroupbenefits.axiscapital.com^
 ||axisinsurance.axiscapital.com^
 ||axislogger.appspot.com^
@@ -26566,7 +26566,6 @@
 ||beacon.klm.com^
 ||beacon.kmi-us.com^
 ||beacon.kodmyran.se^
-||beacon.logging.zozo.com^
 ||beacon.peakhour.io^
 ||beacon.portal-observe.zoopla.co.uk^
 ||beacon.qq.com^
@@ -30566,6 +30565,7 @@
 ||bwgabpdgm.com^
 ||bwgbqdhuyvkqu.site^
 ||bwgrandeprairie.com^
+||bwgtqwn7m2fknhkx1nx8zl2nm555.cfd^
 ||bwin2808.com^
 ||bwinpartypartners.com^
 ||bwj4.hrhibiza.com^
@@ -43281,7 +43281,6 @@
 ||deut2.fdj.fr^
 ||deut3.fdj.fr^
 ||deutontaper.cyou^
-||deutschjobs.xyz^
 ||deuxseethe.com^
 ||dev-analytics.gamespot.ch^
 ||dev-apigw.samsungdmroute.com^
@@ -44099,6 +44098,7 @@
 ||dimoriceplot.com^
 ||dimpled-plan.com^
 ||dimqtugkwxzrq.site^
+||dimwitteddinner.pro^
 ||dimxdtixyhxsg.site^
 ||dinamikakargo.com^
 ||dinecare.org^
@@ -50902,7 +50902,6 @@
 ||espacio351.com^
 ||espaniapizza.openapp.link^
 ||espartocourtin.com^
-||espayutnluzem.store^
 ||espebwvbducri.space^
 ||especiallybeforehand.com^
 ||espfwgdkarzwj.space^
@@ -53713,7 +53712,6 @@
 ||fichesflutier.qpon^
 ||fickletewing.com^
 ||fickley.com^
-||fickotstuk.space^
 ||ficopranced.com^
 ||ficrgqzecanuv.space^
 ||fictionbusinessmensoloist.com^
@@ -55037,7 +55035,6 @@
 ||formysql.com^
 ||forologikespllirofories.firebaseapp.com^
 ||forologikespllirofories.web.app^
-||foronhausgeraete.de^
 ||forpci3.siege-corp.com^
 ||forrentargentina.com.ar^
 ||forroundprince.com^
@@ -70841,6 +70838,7 @@
 ||jifenqiang.com^
 ||jifflebreasts.com^
 ||jiffspedetic.rest^
+||jiffymagnifiersubarctic.com^
 ||jifhntjtfvhvh.online^
 ||jifikwqzupjmz.site^
 ||jifjai.instamotion.com^
@@ -71340,6 +71338,7 @@
 ||joinads.me^
 ||joinb.rune.ai^
 ||joinerysolutions.com^
+||joingroovy.com^
 ||joinmassive.com^
 ||joinmy.site^
 ||joinpropeller.com^
@@ -74634,6 +74633,7 @@
 ||kyahshrubjellica.qpon^
 ||kyanizethruvflaxen.cyou^
 ||kyarame.com^
+||kyb1q8k9i41np7j.cfd^
 ||kyc-holdings.com^
 ||kycgrnuxacgcn.site^
 ||kycperu.com^
@@ -75401,6 +75401,7 @@
 ||lbbuydqzwsyek.space^
 ||lbc.lesbonscommerces.fr^
 ||lbdntfvcafqjp.online^
+||lbeato.store^
 ||lbefscvpuihal.website^
 ||lbero.it^
 ||lbfespmneslew.space^
@@ -78711,6 +78712,7 @@
 ||logging.thefragranceshop.co.uk^
 ||logging.to^
 ||logging.vstlsrv.com^
+||logging.zozo.com^
 ||logging1.unicorncasino.link^
 ||loggingapi.spingo.com^
 ||loggw-ex.alipay.com^
@@ -79323,7 +79325,6 @@
 ||lpiclzjsiwsaw.online^
 ||lpipua.kcar.com^
 ||lpirusci.in^
-||lpizibqu.in^
 ||lpjnugxqeofzm.site^
 ||lpjxlnldaryvk.online^
 ||lpklqoaezptbr.space^
@@ -90237,6 +90238,7 @@
 ||mexicocatamarans.com^
 ||mexicotabs.com^
 ||meyddubqxekbd.site^
+||meyerenergie.com^
 ||meyfcxephqjbc.site^
 ||meypeg.videdressing.com^
 ||mezima.com^
@@ -93586,7 +93588,6 @@
 ||nakedanalytics.net^
 ||nakedly.ai^
 ||nakerpaijama.com^
-||nakitbahis.one^
 ||nakooarsenal.com^
 ||nakooverawn.cyou^
 ||nala.headuplabs.com^
@@ -95482,6 +95483,7 @@
 ||novanet.vn^
 ||novaon.asia^
 ||novaon.vn^
+||novaonads.com^
 ||novaonx.com^
 ||novaseekers.com^
 ||novazen.net^
@@ -124061,7 +124063,6 @@
 ||spin83qr.com^
 ||spinachhypocrisy.com^
 ||spinasale.com^
-||spinbara-online.de^
 ||spinbox.net^
 ||spinbox.techtracker.com^
 ||spinbox.versiontracker.com^
@@ -131879,6 +131880,7 @@
 ||t2click.com^
 ||t2f3pqd40.com^
 ||t2lgo.com^
+||t2yaew3kt1.com^
 ||t3.aboutyou.com^
 ||t3.aboutyou.de^
 ||t3.adac.de^
@@ -155287,7 +155289,6 @@
 ||zkdvaodpyoxvd.online^
 ||zkebwy.copenhagenstudios.com^
 ||zkekrrntdwayd.space^
-||zketaftivxan.in^
 ||zkgbexqaimtdr.space^
 ||zkggtossfobzd.space^
 ||zkkkvb.welovebags.de^
@@ -155776,6 +155777,7 @@
 ||zt-za.fr^
 ||zt.gifshow.com^
 ||zt2088.com^
+||zt695womljuvuzthzn5qtbqvu3gt.cfd^
 ||ztarkm.johnnie-o.com^
 ||ztbbpz.betten.de^
 ||ztbgtublbhlyc.website^
