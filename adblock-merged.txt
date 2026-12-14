@@ -2,19 +2,20 @@
 ! Title: Merged Lite · HaGeZi Light + anti-AD + AWAvenue
 ! Description: 三源合并精简版：HaGeZi Multi LIGHT + anti-AD + AWAvenue Ads Rule。已去除重复、被父域覆盖的子域规则与例外下的死规则，过滤效果与三源叠加一致。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-13 20:46:09 UTC+8
-! Rules: 158069
+! Generated: 2026-12-14 15:33:48 UTC+8
+! Rules: 158080
 ! Sources:
 !   - HaGeZi Multi LIGHT: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 29382 条 · 父域覆盖 7557 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 29355 条 · 父域覆盖 7557 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0--d.com^
 ||0-02.net^
 ||0-btc.com^
 ||0-energy.com^
 ||0-tox.com^
+||0.07c225f3.online^
 ||0.myikas.com^
 ||0.net.easyjet.com^
 ||0.to^
@@ -242,7 +243,6 @@
 ||07b3.pandasuite.io^
 ||07b5ec4fa6.com^
 ||07bfd39c76.com^
-||07c225f3.online^
 ||07e3965bbd.com^
 ||07sketches.com^
 ||08082c0ad5.com^
@@ -2251,6 +2251,7 @@
 ||365jars.com^
 ||365news.biz^
 ||365rebo.com^
+||36756d7079.com^
 ||367b6313-2b32-47dc-96e6-6c230801acdc.usrfiles.com^
 ||367p.com^
 ||3692022.com^
@@ -3619,7 +3620,6 @@
 ||782c161d89.com^
 ||7846kugkrc425475gli7zkkpe.cfd^
 ||78587924.xyz^
-||78796.vip^
 ||788111.com^
 ||788facb124.com^
 ||7898a9d175.com^
@@ -4041,6 +4041,7 @@
 ||8yqqgn5g.xyz^
 ||8z1eg6o2j.com^
 ||8zqpw2lj8n.com^
+||9.07c225f3.online^
 ||90-music.com^
 ||90053999.com^
 ||900bets10.com^
@@ -8917,6 +8918,7 @@
 ||adeprimo.se^
 ||adeptdoorstep.com^
 ||adeptgripthreshold.com^
+||adeptmind.ai^
 ||adeq.hiidc.com.cn^
 ||adeqmedia.com^
 ||ader.mobi^
@@ -11521,6 +11523,7 @@
 ||adsexo.com^
 ||adsexse.com^
 ||adseye.com^
+||adsfac.eu^
 ||adsfac.net^
 ||adsfactor.net^
 ||adsfall.com^
@@ -14455,6 +14458,7 @@
 ||ambitbio.com^
 ||ambitionbookingslick.com^
 ||ambitious-collar.pro^
+||ambitious-flight.pro^
 ||ambitiousmarket.pro^
 ||ambitioussupreme.com^
 ||amblerpisky.cfd^
@@ -20260,7 +20264,6 @@
 ||analytics.typewhisper.com^
 ||analytics.typo3-webagentur.com^
 ||analytics.uat.kreditzinsene.de^
-||analytics.uat.proadvisor.com.au^
 ||analytics.ub.uni-freiburg.de^
 ||analytics.uberspace.de^
 ||analytics.ubports.com^
@@ -20950,7 +20953,6 @@
 ||analytiikka.tyomarkkinatori.fi^
 ||analytiikka.verkkouutiset.fi^
 ||analytiikka2.terveyskyla.fi^
-||analytik.xyz^
 ||analytika.mytago.cz^
 ||analytika.wpkompletne.cz^
 ||analytiks.padoa.fr^
@@ -23002,6 +23004,7 @@
 ||apple-track-location.hereweb.com^
 ||apple.analnoe24.com^
 ||apple.www.letv.com^
+||apple13.tattoo^
 ||appleapp.istore.pt^
 ||appleapp.istyle.bg^
 ||appleapp.istyle.cz^
@@ -26290,7 +26293,6 @@
 ||bas.boshi.tv^
 ||basaltshelldog.com^
 ||basculegybed.com^
-||base.shop^
 ||baseballoutlet.pl^
 ||baseboosters.com^
 ||baseearsh.com^
@@ -27554,7 +27556,6 @@
 ||bf46dd419c.com^
 ||bf608c30c9.com^
 ||bf8eulp1crk7jwfk.cyou^
-||bfa880f893.36756d7079.com^
 ||bfakfxslixdbx.site^
 ||bfast.com^
 ||bfatejqxzleqa.site^
@@ -28636,6 +28637,7 @@
 ||blubberspoiled.com^
 ||bludgeentraps.com^
 ||bludomain7.net^
+||blue-lake.pro^
 ||blue-ribbonmacadamizeprovide.com^
 ||blue-technology.pro^
 ||blue.nbc4i.com^
@@ -32362,7 +32364,6 @@
 ||catbaparadisehotel.com.vn^
 ||catchedegyptcoccyx.cyou^
 ||catchesbaiza.com^
-||catchingupwithkate.com^
 ||catchvideo.net^
 ||catcut.net^
 ||caterlearnt.qpon^
@@ -34559,6 +34560,7 @@
 ||clerumzanana.rest^
 ||clerusotiose.click^
 ||cletkgeeyjqsu.space^
+||clever-black.pro^
 ||clever-ibis.cloudvent.net^
 ||cleverads.vn^
 ||cleverbasin.com^
@@ -45582,6 +45584,7 @@
 ||dobbomqaokbpw.site^
 ||dobbymuggily.com^
 ||dobbyporn.com^
+||dobidoist.com^
 ||dobra-bramka-sms.pl^
 ||dobrezrodla.com^
 ||dobrhoovkxoru.website^
@@ -47698,7 +47701,6 @@
 ||e-referrer.com^
 ||e-serviceparts.info^
 ||e-stat.huya.com^
-||e-tabs.com^
 ||e-taekwang.com^
 ||e-traffix.de^
 ||e-varnava.ru^
@@ -56728,6 +56730,7 @@
 ||funoriskimo.cfd^
 ||funoverbored.com^
 ||funoverflow.com^
+||funpageexchange.com^
 ||funsdata.com^
 ||funshion.net.cn^
 ||funstage.com^
@@ -61030,7 +61033,6 @@
 ||groinenamel.com^
 ||groleegni.net^
 ||grookilteepsou.net^
-||groompempou.com^
 ||grooveguides.com^
 ||groovespacing.com^
 ||groovinads.com^
@@ -68328,6 +68330,7 @@
 ||info.dunnhumby.com^
 ||info.duprelogistics.com^
 ||info.dynamictechservices.com^
+||info.e-tabs.com^
 ||info.e.royalmail.com^
 ||info.eagleinvsys.com^
 ||info.easealert.com^
@@ -75939,6 +75942,7 @@
 ||lameconnotation.com^
 ||lameletters.com^
 ||lamentmungy.com^
+||lameterabraum.click^
 ||lamettafiglikepepped.cyou^
 ||lamistapratal.cyou^
 ||lammasbananas.com^
@@ -92906,7 +92910,6 @@
 ||moneyhay.net^
 ||moneymakercdn.com^
 ||moneyoyo.com^
-||moneyvi.xyz^
 ||monfex.com^
 ||mongoosemetrics.com^
 ||mongosh-telemetry.mongodb.com^
@@ -93229,7 +93232,6 @@
 ||move.azets.no^
 ||move.azets.se^
 ||movedmensing.com^
-||moveislar.com^
 ||movemeal.com^
 ||movementshereafter.com^
 ||moversa.com^
@@ -97658,7 +97660,6 @@
 ||obqj2.com^
 ||obqj5.com^
 ||obqjcftbbenz.com^
-||obqmapjusdty.in^
 ||obqvss.debameubelen.be^
 ||obrazy.dlabiznesu.pracuj.pl^
 ||obrchnpfwsbiz.website^
@@ -108520,6 +108521,7 @@
 ||qimtek.se^
 ||qincai.info^
 ||qinchugudao.com^
+||qinero.com^
 ||qinghua.cc^
 ||qinghyx.com^
 ||qingniatouzi.com^
@@ -110113,7 +110115,6 @@
 ||raveigryeggfj.website^
 ||ravelin.click^
 ||ravelin.net^
-||raven.adeptmind.ai^
 ||ravenfarm.tech^
 ||ravenousamuse.com^
 ||ravenrainbow.com^
@@ -125708,6 +125709,7 @@
 ||spoolermoy.com^
 ||spoolspelage.com^
 ||spoonballoon.com^
+||spoonfulzine.com^
 ||spoonsilk.com^
 ||spoor-api.ft.com^
 ||sportalmk.com^
@@ -128621,6 +128623,7 @@
 ||sstpm.proffsmagasinet.se^
 ||sstqtjqzyrppq.space^
 ||sstrk.auvieuxcampeur.fr^
+||sstrk.printemps.com^
 ||sstrk.qobuz.com^
 ||ssts.westcoasthifi.com.au^
 ||ssts.www.hoyer.de^
@@ -129972,6 +129975,7 @@
 ||stats.engeldirekt.de^
 ||stats.epayworldwide.com^
 ||stats.epic.com^
+||stats.eprice.fi^
 ||stats.equium.io^
 ||stats.erikinthekitchen.com^
 ||stats.erlef.org^
@@ -134167,6 +134171,7 @@
 ||tanburcornily.cfd^
 ||tanceteventu.com^
 ||tanecarbora.cfd^
+||tanetzc.com^
 ||tangchaohes.cn^
 ||tangentskags.cyou^
 ||tanger.com.br^
@@ -138088,6 +138093,7 @@
 ||tournamentnoble.com^
 ||tourspicker.com^
 ||tourstogo.us^
+||tousesabbr.cyou^
 ||toushibao.com^
 ||tousingazotous.qpon^
 ||touslescrolar.rest^
@@ -141474,6 +141480,7 @@
 ||trk.cremebonjour.se^
 ||trk.croma.nl^
 ||trk.crozdesk.com^
+||trk.cultura.com^
 ||trk.cx.motivcx.com^
 ||trk.cytelligence.io^
 ||trk.cz.business.westernunion.com^
@@ -150713,6 +150720,7 @@
 ||wep.wf^
 ||wep016.top^
 ||wepany.tripbeat.com^
+||weplayer.cc^
 ||weptnastyturmoil.com^
 ||weptseasickrhythm.com^
 ||weq.me^
@@ -155662,6 +155670,9 @@
 ||youraccordanceparquet.com^
 ||youradexchange.com^
 ||youramigo.com^
+||yourarrivsteyin-35792044.com^
+||yourarrivsteyin-63820149.com^
+||yourarrivsteyin-69124853.com^
 ||yourblocksite.com^
 ||yourbow.com^
 ||yourcare.pennstatehealth.org^
