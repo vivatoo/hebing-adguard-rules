@@ -2,13 +2,13 @@
 ! Title: Merged Lite · HaGeZi Light + anti-AD + AWAvenue
 ! Description: 三源合并精简版：HaGeZi Multi LIGHT + anti-AD + AWAvenue Ads Rule。已去除重复、被父域覆盖的子域规则与例外下的死规则，过滤效果与三源叠加一致。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-19 19:45:07 UTC+8
-! Rules: 157307
+! Generated: 2026-12-20 00:48:56 UTC+8
+! Rules: 157323
 ! Sources:
 !   - HaGeZi Multi LIGHT: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 30238 条 · 父域覆盖 7713 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 30222 条 · 父域覆盖 7713 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0--d.com^
 ||0-02.net^
@@ -1849,7 +1849,6 @@
 ||2aa6f9qgrh9.acc.evservice.nl^
 ||2ab328p.2ab328bb708129b61c452ab70b7eb08e54567b8d.com^
 ||2aefgbf.de^
-||2agency.net^
 ||2agmk5mh07.com^
 ||2b3de9e8f4.com^
 ||2b91f59493.com^
@@ -2008,6 +2007,7 @@
 ||2rmifan7n.de^
 ||2s2enegt0.de^
 ||2s5rm8cz8p.com^
+||2s834jr0a.com^
 ||2search.org^
 ||2site.com^
 ||2smarttracker.com^
@@ -2051,6 +2051,7 @@
 ||2y2s.com^
 ||2y8mow8wrzgf45m6yo2o5n.cfd^
 ||2yh6rubr2nwkyyrx.cfd^
+||2ykctmy6vupeigykz52xmcgojru8mpok86.cfd^
 ||2ykz4plj.xyz^
 ||2ypkht.ru^
 ||2ypqjxnzo.com^
@@ -10231,6 +10232,7 @@
 ||ads.domeus.com^
 ||ads.dontpad.com^
 ||ads.doradcasmaku.pl^
+||ads.downloader.bot^
 ||ads.draugas.lt^
 ||ads.drdr.ir^
 ||ads.driverxxx.com^
@@ -21500,7 +21502,6 @@
 ||apewirelessdiscard.com^
 ||apex-ad.com^
 ||apexinnotech.com^
-||apexserial.xyz^
 ||apexstats.com^
 ||apextag.com^
 ||apextwo.com^
@@ -28528,6 +28529,7 @@
 ||bloomsend.com^
 ||bloopersporouscaunch.cfd^
 ||bloopromaika.cfd^
+||blossomfx.cn^
 ||blossomrainbow.pro^
 ||blossoms.com^
 ||blossomstorm.com^
@@ -34926,6 +34928,7 @@
 ||clk.liberty-e.com^
 ||clk.mindfulsuite.com^
 ||clk.offershields.com^
+||clk.ourdream.ai^
 ||clk.ubi.com^
 ||clk.uunt.com^
 ||clk.wagon-hire.com^
@@ -36175,6 +36178,7 @@
 ||colorfulpet.com^
 ||colorfulromance.com^
 ||colorfulsunset.com^
+||coloringisland.com^
 ||colorless-collar.pro^
 ||colorlesssir.pro^
 ||coloroptimizer.com^
@@ -61036,6 +61040,8 @@
 ||gtm-sst-se.mathem.se^
 ||gtm-sst-server.services.everquote.com^
 ||gtm-sst.crowdin.com^
+||gtm-tagging.bose.com^
+||gtm-tagging.bose.de^
 ||gtm-tiktok.theorchard.com^
 ||gtm-tracking.engelvoelkers.com^
 ||gtm.4patriots.com^
@@ -61791,6 +61797,7 @@
 ||h4tmdz92jq.com^
 ||h4z2ko7lb.com^
 ||h5.hpplay.com.cn^
+||h5.isnssdk.com^
 ||h5.jiumaster.com^
 ||h5.pk1179.com^
 ||h5.super-dreamers.com^
@@ -65361,6 +65368,7 @@
 ||i.iamgia.com^
 ||i.im8health.com^
 ||i.insideweather.com^
+||i.isnssdk.com^
 ||i.jaxxon.com^
 ||i.jiathis.com^
 ||i.jonesroadbeauty.com^
@@ -65424,6 +65432,7 @@
 ||i1.services.social.microsoft.com.nsatc.net^
 ||i1236.net^
 ||i138.keski-hame.fi^
+||i16-tb.isnssdk.com^
 ||i16vlgqdhh.com^
 ||i2.akjunshi.com^
 ||i2.fsastore.com^
@@ -65689,6 +65698,7 @@
 ||icg-in.com^
 ||icg-in.info^
 ||icgirls.com^
+||ichannel.isnssdk.com^
 ||ichaosheng.com^
 ||ichc1.xinglinpukang.com^
 ||iche88.cn^
@@ -68659,6 +68669,7 @@
 ||ingest.promptwatch.com^
 ||ingest.statdive.com^
 ||ingest.t3.codes^
+||ingest.us.signoz.cloud^
 ||ingest.webcol.sdp.peacocktv.com^
 ||ingesteer.services-prod.nsvcs.net^
 ||ingestion.zetta.so^
@@ -69932,7 +69943,6 @@
 ||ismyagiosdiodont.cyou^
 ||ismykzpnq.com^
 ||isn.nl^
-||isnssdk.com^
 ||isnwvcmuobaol.space^
 ||iso100.ru^
 ||isoamylhagbuts.com^
@@ -70352,10 +70362,6 @@
 ||iyes.youku.com^
 ||iyexlhpephrif.site^
 ||iyfbodn.com^
-||iyfgmn.com^
-||iyfhshsp.com^
-||iyfja.com^
-||iyfjhnd.com^
 ||iyfmaf.com^
 ||iyfmj.com^
 ||iyfnjs.com^
@@ -72973,6 +72979,7 @@
 ||k3fhy6mcbveuqyfb.cfd^
 ||k4-kulturgarten.de^
 ||k472.loviisansanomat.fi^
+||k4byy75y57mipgrkfn8pvfhq5nct.cfd^
 ||k50.rtl2.de^
 ||k50.ru^
 ||k55p9ka2.de^
@@ -78737,6 +78744,7 @@
 ||log-lf.snssdk.com^
 ||log-lq.snssdk.com^
 ||log-mediation.easemobi.net^
+||log-mva.isnssdk.com^
 ||log-nontt.bytegsdk.com^
 ||log-operate-1.eye4.cn^
 ||log-pq.shopfully.cloud^
@@ -78877,6 +78885,7 @@
 ||log.immergo.tv^
 ||log.internetat.tv^
 ||log.ireader.com^
+||log.isnssdk.com^
 ||log.iypkb6.com^
 ||log.jackpotfriendsslots.com^
 ||log.jackpotmasterslots.com^
@@ -92379,6 +92388,7 @@
 ||mon.byteoversea.com^
 ||mon.capcutapi.us^
 ||mon.ingservices.nl^
+||mon.isnssdk.com^
 ||mon.snssdk.com^
 ||mon.tiktokv.com^
 ||mon.tiktokv.eu.ttdns3.com^
@@ -96370,7 +96380,6 @@
 ||nrtubi.sobrico.com^
 ||nrtuphnatfvjn.site^
 ||nrtuzecmrdhmb.space^
-||nrtzmwzg.marcos.com^
 ||nrulamogmoh.in^
 ||nruqhuxxortxi.online^
 ||nrutzdaq.com^
@@ -99791,7 +99800,6 @@
 ||ouraxgpmmjzvb.website^
 ||ourblogthing.com^
 ||ourdnpptyeedn.website^
-||ourdream.ai^
 ||ourdreamersai1.com^
 ||ourdzgytgdntx.site^
 ||ourgez.firebaseapp.com^
@@ -100915,6 +100923,7 @@
 ||pangolin-sdk-toutiao.com^
 ||pangolin-sdk-toutiao1.com^
 ||pangolin.snssdk.com^
+||pangolin16.isnssdk.com^
 ||pangolin16.sgsnssdk.com^
 ||pangsoundpayback.com^
 ||pangsymmory.com^
@@ -105525,7 +105534,6 @@
 ||practivate.adobe.com^
 ||pracuj.hit.gemius.pl^
 ||pradakomechanicals.com^
-||praddpro.de^
 ||praght.tech^
 ||prahmnatured.com^
 ||prairiedog.hashnode.com^
@@ -107932,6 +107940,7 @@
 ||qhaqrwrsfjiev.site^
 ||qhbetzsrzzslg.site^
 ||qhchh.com^
+||qhdjhsc.com^
 ||qhdjhw.com^
 ||qhdlakajcgcul.space^
 ||qhdzljxsb.cn^
@@ -108451,6 +108460,7 @@
 ||qrfdaxoxjwgyu.space^
 ||qrfgfqrokccwh.site^
 ||qrgetitbngtiz.online^
+||qrh7yf3hj.com^
 ||qri2r94eeajr.innovationcast.com^
 ||qrigpyenjfbcv.site^
 ||qriqiz.lifeisgood.com^
@@ -109110,6 +109120,7 @@
 ||r.my.com^
 ||r.niwepa.com^
 ||r.onmyway.com^
+||r.ourdream.ai^
 ||r.phhhoto.com^
 ||r.pixgold.com^
 ||r.powuta.com^
@@ -112991,6 +113002,7 @@
 ||ruddishwakon.com^
 ||ruddsiolite.com^
 ||ruddy-pass.com^
+||rude-movie.com^
 ||rudechangingmetropolitan.com^
 ||rudgestocks.qpon^
 ||rudimentarytheoreticalrome.com^
@@ -115786,7 +115798,6 @@
 ||searchignite.com^
 ||searchitems.com^
 ||searchlnk.ru^
-||searchmagnified.com^
 ||searchmarketing.com^
 ||searchmarquis.com^
 ||searchmiracle.com^
@@ -116141,7 +116152,6 @@
 ||securemoropus.com^
 ||securepaths.com^
 ||securerootsad.com^
-||securesearchnow.com^
 ||secureserverlogin.app^
 ||securesignupoffers.org^
 ||securestats.callawaygolf.com^
@@ -136031,7 +136041,6 @@
 ||tianshilv.cn^
 ||tianshu-x.gtimg.cn^
 ||tianshu.gtimg.cn^
-||tiantecm.com^
 ||tiantiansoft.com^
 ||tianwenhu.com^
 ||tiaolianbao.com^
@@ -136904,6 +136913,7 @@
 ||tnc0-normal-my.tiktokv.com^
 ||tnc0-normal-useast1a.tiktokv.com^
 ||tnc16-alisg.byteoversea.com^
+||tnc16-alisg.isnssdk.com^
 ||tnc16-normal-no1a.tiktokv.eu^
 ||tnc16-normal-us-ttp.capcutapi.us^
 ||tnc16-normal-us-ttp2.capcutapi.us^
@@ -136915,6 +136925,7 @@
 ||tnc16-platform-useast2a.tiktokv.com^
 ||tnc16-sg.hypic.com^
 ||tnc16-useast1a.byteoversea.com^
+||tnc16-useast1a.isnssdk.com^
 ||tnc19-normal-no1a.tiktokv.eu^
 ||tnc19-normal-useast5.tiktokv.us^
 ||tnc19-normal-useast8.tiktokv.us^
@@ -140774,6 +140785,7 @@
 ||triunepropus.qpon^
 ||trivetincur.com^
 ||trivialblowgun.com^
+||trivio-handel.de^
 ||trivus-si.com^
 ||trix.net^
 ||trizoicaequi.com^
@@ -141518,6 +141530,7 @@
 ||ttdaomggbigdg.space^
 ||ttdbh.com^
 ||ttdbj.com^
+||ttdl-ads.b-cdn.net^
 ||ttdrwznrvngka.site^
 ||ttedwm.com^
 ||ttekf42.com^
@@ -144272,6 +144285,7 @@
 ||unwrittenheight.pro^
 ||unxvbclfpnkow.online^
 ||unynuatetmujq.space^
+||unypud.cn^
 ||unyzea.aboutyou.sk^
 ||uo.assessschisma.com^
 ||uo.jstaogu.com^
@@ -149935,6 +149949,7 @@
 ||wefnxcbkgvsku.site^
 ||weforads.com^
 ||wegetpaid.net^
+||wegowan.com^
 ||wegrowcoaching.com^
 ||wehboguwartjd.online^
 ||wehcqqqrrnxmd.space^
@@ -156224,6 +156239,7 @@
 ||zimadifirenze.net.anwalt.de^
 ||zimg.jp^
 ||zimoccaengrave.shop^
+||zimoyzharko.org^
 ||zimpolo.com^
 ||zimvlqwrtadmi.space^
 ||zinamax.pl^
