@@ -2,13 +2,13 @@
 ! Title: Merged Lite · HaGeZi Light + anti-AD + AWAvenue
 ! Description: 三源合并精简版：HaGeZi Multi LIGHT + anti-AD + AWAvenue Ads Rule。已去除重复、被父域覆盖的子域规则与例外下的死规则，过滤效果与三源叠加一致。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-21 05:20:16 UTC+8
-! Rules: 158437
+! Generated: 2026-12-21 12:54:18 UTC+8
+! Rules: 158434
 ! Sources:
 !   - HaGeZi Multi LIGHT: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 30704 条 · 父域覆盖 7788 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 30696 条 · 父域覆盖 7788 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0--d.com^
 ||0-02.net^
@@ -2143,6 +2143,7 @@
 ||3279z.xyz^
 ||329329.com^
 ||32azzino777.net^
+||32i45wr1r4v6qhrhyuxvkm7uz5xfu.cfd^
 ||32nk.com^
 ||32redpoker.com^
 ||33-trk-srv.com^
@@ -11884,7 +11885,6 @@
 ||adsy.mail.bg^
 ||adsyield.com^
 ||adsymptotic.com^
-||adsync.global^
 ||adsyndication.msn.com^
 ||adsynergy.com^
 ||adsynergy.xyz^
@@ -14985,7 +14985,6 @@
 ||analytic.anessoft.com^
 ||analytic.anniebing.com^
 ||analytic.ardenehousevets.co.uk^
-||analytic.arginina.com^
 ||analytic.avetas.com^
 ||analytic.backpa.com^
 ||analytic.basenfasten-usedom.de^
@@ -19695,7 +19694,6 @@
 ||analytics.setlist-app.com^
 ||analytics.sexcelebrity.to^
 ||analytics.sexlikereal.com^
-||analytics.sfccmo.com^
 ||analytics.sferaufficio.com^
 ||analytics.sgaus.net^
 ||analytics.sgnsport.se^
@@ -33800,6 +33798,7 @@
 ||chattgpt.cc^
 ||chattigreeks.click^
 ||chattysnaps.com^
+||chatursply.com^
 ||chatwaifuapp.com^
 ||chatwing.com^
 ||chauckee.net^
@@ -36700,6 +36699,7 @@
 ||companyinspired.com^
 ||companysharp.com^
 ||comparativehoneycomb.com^
+||comparativevegetables.com^
 ||compare.easyviaggio.com^
 ||compare.easyviajar.com^
 ||comparedwooscore.com^
@@ -43715,9 +43715,7 @@
 ||demizhe.com^
 ||demkc32bq01ah.cloudfront.net^
 ||demo-analytic.jumpupfest.ch^
-||demo-analytics.herz-thorax.at^
 ||demo-mktg.vodafone.com^
-||demo-tailwind-sooty.vercel.app^
 ||demo.emaillpb.adobe.com^
 ||demo.gomi.do^
 ||demo.xinqcr.com^
@@ -43749,7 +43747,6 @@
 ||denayphlox.top^
 ||denbeigemark.com^
 ||denbypotteryuk.com^
-||dendranthe4edm7um.com^
 ||dendreonlawsuit.com^
 ||dendrito.name^
 ||deneblurt.com^
@@ -46472,6 +46469,7 @@
 ||dragonflypond.biz^
 ||dragonflyproblemsubway.com^
 ||dragonflyrock.com^
+||dragonlace.net^
 ||dragontamer.net^
 ||dragscag.cyou^
 ||dragstergibletshaded.com^
@@ -50805,7 +50803,6 @@
 ||enchantingtundra.com^
 ||enchantingvalley.com^
 ||enchantmentwhichever.com^
-||encinterativa.com.br^
 ||encirclesheriffemit.com^
 ||enciunjktxfnf.com^
 ||encodediagnosisrelish.com^
@@ -51581,6 +51578,7 @@
 ||ershniff.com^
 ||ersislaqands.com^
 ||ersrhabzobxse.site^
+||ert3my6gucx3obctb34fui2hf.cfd^
 ||ert5.rmcsport.tv^
 ||ertya.com^
 ||ertyu.com^
@@ -55235,7 +55233,6 @@
 ||fllmnnjbyvylf.website^
 ||flluae.com^
 ||flmb.cheapcaribbean.com^
-||flmpufjijzyua.store^
 ||flneurtagula.qpon^
 ||flnfeuesmzmzy.online^
 ||flnkmj.hometogo.fr^
@@ -63615,6 +63612,7 @@
 ||hhqiglbfabbdf.space^
 ||hhr24qzehs.com^
 ||hhrbryqfizuzv.site^
+||hhroyznxehzfjmv7p19e4ljl4.cfd^
 ||hhrpqxcdyauxs.online^
 ||hhs1-sz7q4.com^
 ||hht8m6w8mnug.quine.sh^
@@ -65799,7 +65797,6 @@
 ||i-i.lt^
 ||i-in.browser.heytapmobile.com^
 ||i-insurance.finzfin.com^
-||i-ksiazka.pl^
 ||i-lookup.com^
 ||i-mobi.pl^
 ||i-mobile.co.jp^
@@ -82750,7 +82747,6 @@
 ||maltedsanxious.com^
 ||malthahooye.com^
 ||malupieng.com.br^
-||malware-scan.com^
 ||malwareremovalbot.com^
 ||mam.netease.com^
 ||mam6.netease.com^
@@ -98110,6 +98106,7 @@
 ||odc.renault.com.br^
 ||odc.renault.com.tr^
 ||odc.renault.de^
+||odc.renault.it^
 ||odc.renault.pt^
 ||odc.renault.ua^
 ||odc.wunderground.com^
@@ -98338,6 +98335,7 @@
 ||offspringthisscarcely.com^
 ||ofgbrixdfnebe.site^
 ||ofgfkiot.in^
+||ofgogoatan.com^
 ||ofgreencolumn.com^
 ||ofgxwyvlechxd.site^
 ||ofhkcsf.com^
@@ -106050,6 +106048,7 @@
 ||potorooverbumanice.cyou^
 ||potphx.com^
 ||potreroxenyl.cfd^
+||potsaglu.net^
 ||potslascivious.com^
 ||potsypardine.qpon^
 ||pottagegobony.cyou^
@@ -120023,7 +120022,6 @@
 ||shoogloonetwork.com^
 ||shooksurgeondialogue.com^
 ||shoolsnozzle.cfd^
-||shoomotairt.net^
 ||shooterambeerskiltie.cfd^
 ||shooterexaminationcognizance.com^
 ||shooterurgedearlier.com^
@@ -132388,7 +132386,6 @@
 ||surplusdesignerjust.com^
 ||surpreendaapp.hanzo.com.br^
 ||surprisinglystaunchdemocratic.com^
-||surproductionlift.firebaseapp.com^
 ||surrogateicybeagle.com^
 ||surstrom.com^
 ||survana.store^
@@ -136876,6 +136873,7 @@
 ||thoseeducation.com^
 ||thoseshades.com^
 ||thoughtful072925.shop^
+||thoughtfulgather.pro^
 ||thoughtfulperiodicescalator.com^
 ||thoughtleadr.com^
 ||thoughtlessknot.com^
@@ -152173,6 +152171,7 @@
 ||wo.tc^
 ||wo0f-woof.com^
 ||wo685.com^
+||woafoame.net^
 ||woaizhongguo.cdn111222.com^
 ||woaldskathode.com^
 ||wobblestatian.com^
@@ -153849,7 +153848,6 @@
 ||xhxt2016.com^
 ||xhxtdjx.com^
 ||xhyd.uxyrl.cn^
-||xhydh1.xyz^
 ||xhydzoav.in^
 ||xhyktech.com^
 ||xhymitti.in^
@@ -154359,7 +154357,6 @@
 ||xpe.cxaerp.com^
 ||xpeeps.com^
 ||xpejigor.in^
-||xpertase1.firebaseapp.com^
 ||xpfpctnclgruq.online^
 ||xpglvruebmgj.com^
 ||xphmbeda.com^
