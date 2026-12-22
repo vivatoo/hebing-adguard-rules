@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 21:45:21 UTC+8",
+  "generated": "2026-12-23 06:52:32 UTC+8",
   "sources": [
     {
       "name": "HaGeZi Multi LIGHT",
@@ -14,12 +14,12 @@
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
     }
   ],
-  "input_rules": 176184,
-  "duplicate_across_lists": 30932,
+  "input_rules": 176179,
+  "duplicate_across_lists": 30897,
   "covered_by_parent_domain": 7965,
   "dead_under_exception": 4,
   "wildcard_dropped": 2,
-  "output_rules": 168213,
-  "final_domains": 168104,
+  "output_rules": 168208,
+  "final_domains": 168099,
   "output_file": "adblock-merged.txt"
 }
