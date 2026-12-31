@@ -2,10 +2,10 @@
 ! Title: Merged Lite · HaGeZi Light + anti-AD + AWAvenue
 ! Description: 三源合并精简版：HaGeZi Multi LIGHT + anti-AD + AWAvenue Ads Rule。已去除重复、被父域覆盖的子域规则与例外下的死规则，过滤效果与三源叠加一致。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-31 07:26:37 UTC+8
+! Generated: 2026-12-31 13:46:32 UTC+8
 ! Rules: 170056
 ! Sources:
-!   - HaGeZi Multi LIGHT: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt
+!   - HaGeZi Multi LIGHT: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/light.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
 ! Removed: 跨源重复 31143 条 · 父域覆盖 8362 条 · 例外死规则 4 条 · 通配冗余 2 条

@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31 07:26:37 UTC+8",
+  "generated": "2026-12-31 13:46:32 UTC+8",
   "sources": [
     {
       "name": "HaGeZi Multi LIGHT",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt"
+      "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/light.txt"
     },
     {
       "name": "anti-AD",
